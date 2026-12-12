@@ -1,1 +1,1 @@
-this is thde file fir git practice
+this is thde file for git practice
